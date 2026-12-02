@@ -1,4 +1,4 @@
-/*main関数がないときNo.45*/
+/*main関数がないときNo.2*/
 # include<stdio.h>
 int sub() {
     int a = 10;
