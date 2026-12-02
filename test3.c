@@ -1,4 +1,4 @@
-/*ループ処理（for / while）と break / continue No.1〜11, 19〜22, 31〜36, 41〜42, 49, 52, 56*/
+/*ループ処理（for / while）と break / continue No.1, 3〜6, 8〜13, 23〜26, 36〜38, 41〜43, 48〜49, 51, 54, 58*/
 
 #include <stdio.h>
 
