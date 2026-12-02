@@ -1,0 +1,104 @@
+@startuml
+!pragma teoz true
+scale 1.2
+skinparam responseMessageBelowArrow true
+actor "main" as main
+participant "b" as b_main
+activate main
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main ** : <<bind>> b
+main <-- b_main : @b
+main -> b_main : <<assign>> b=10
+activate b_main
+main <-- b_main : 10
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 10
+group if [a < b]
+main -[hidden]> b_main : ""
+end
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 10
+group if [a <= b]
+main -[hidden]> b_main : ""
+end
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 10
+group if [a > b]
+end
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 10
+group if [a >= b]
+end
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 10
+group if [a == b]
+end
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 10
+group if [a != b]
+main -[hidden]> b_main : ""
+end
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 10
+group if [a && b]
+main -[hidden]> b_main : ""
+end
+main -[hidden]> b_main : ""
+group if [a || b]
+main -[hidden]> b_main : ""
+end
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 10
+group if [(a + 5) == b]
+main -[hidden]> b_main : ""
+end
+main -[hidden]> b_main : ""
+group if [a == 1]
+main -[hidden]> b_main : ""
+else else-if: a == 2
+main -[hidden]> b_main : ""
+else else-if: a == 5
+main -[hidden]> b_main : ""
+end
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+group for [i < b]
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 10
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 10
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 10
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 10
+end
+deactivate b_main
+destroy b_main
+@enduml

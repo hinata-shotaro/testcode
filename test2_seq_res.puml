@@ -1,0 +1,44 @@
+@startuml
+!pragma teoz true
+scale 1.2
+skinparam responseMessageBelowArrow true
+actor "main" as main
+participant "res" as res_main
+activate main
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -> res_main ** : <<bind>> res
+main <-- res_main : @res
+activate res_main
+main -> res_main : <<assign>> res=0
+main <-- res_main : 0
+main -[hidden]> res_main : ""
+group if [x > 10]
+else else
+main -[hidden]> res_main : ""
+main -[hidden]> main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> main : ""
+main -> res_main : <<compute>> res=6
+main <-- res_main : 6
+end
+main -[hidden]> res_main : ""
+group if [x == 1]
+main -[hidden]> res_main : ""
+else else-if: x == 2
+end
+main -> res_main : get
+main <-- res_main : 6
+main -[hidden]> main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> main : ""
+deactivate res_main
+destroy res_main
+@enduml

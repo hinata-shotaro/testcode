@@ -1,0 +1,111 @@
+@startuml
+!pragma teoz true
+scale 1.2
+skinparam responseMessageBelowArrow true
+actor "main" as main
+participant "a" as a_main
+activate main
+main -> a_main ** : <<bind>> a
+main <-- a_main : @a
+main -> a_main : <<assign>> a=5
+activate a_main
+main <-- a_main : 5
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -> a_main : get
+main <-- a_main : 5
+main -[hidden]> a_main : ""
+group if [a < b]
+main -[hidden]> a_main : ""
+end
+main -> a_main : get
+main <-- a_main : 5
+main -[hidden]> a_main : ""
+group if [a <= b]
+main -[hidden]> a_main : ""
+end
+main -> a_main : get
+main <-- a_main : 5
+main -[hidden]> a_main : ""
+group if [a > b]
+end
+main -> a_main : get
+main <-- a_main : 5
+main -[hidden]> a_main : ""
+group if [a >= b]
+end
+main -> a_main : get
+main <-- a_main : 5
+main -[hidden]> a_main : ""
+group if [a == b]
+end
+main -> a_main : get
+main <-- a_main : 5
+main -[hidden]> a_main : ""
+group if [a != b]
+main -[hidden]> a_main : ""
+end
+main -> a_main : get
+main <-- a_main : 5
+main -[hidden]> a_main : ""
+group if [a && b]
+main -[hidden]> a_main : ""
+end
+main -> a_main : get
+main <-- a_main : 5
+group if [a || b]
+main -[hidden]> a_main : ""
+end
+main -> a_main : get
+main <-- a_main : 5
+main -[hidden]> a_main : ""
+group if [(a + 5) == b]
+main -[hidden]> a_main : ""
+end
+main -> a_main : get
+main <-- a_main : 5
+group if [a == 1]
+main -> a_main : get
+main <-- a_main : 5
+else else-if: a == 2
+main -> a_main : get
+main <-- a_main : 5
+else else-if: a == 5
+main -[hidden]> a_main : ""
+end
+main -> a_main : get
+main <-- a_main : 5
+main -[hidden]> a_main : ""
+group for [i < b]
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -> a_main : get
+main <-- a_main : 5
+main -> a_main : <<compute>> a=6
+main <-- a_main : 6
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -> a_main : get
+main <-- a_main : 6
+main -> a_main : <<compute>> a=7
+main <-- a_main : 7
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -> a_main : get
+main <-- a_main : 7
+main -> a_main : <<compute>> a=8
+main <-- a_main : 8
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+end
+deactivate a_main
+destroy a_main
+@enduml

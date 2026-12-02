@@ -1,0 +1,110 @@
+@startuml
+!pragma teoz true
+scale 1.2
+skinparam responseMessageBelowArrow true
+actor "main" as main
+participant "i" as i_main
+activate main
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+main -> i_main ** : <<bind>> i
+main <-- i_main : @i
+main -> i_main : <<assign>> i=0
+activate i_main
+main <-- i_main : 0
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+group if [a < b]
+main -> i_main : <<assign>> i=1
+main <-- i_main : 1
+end
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+group if [a <= b]
+main -> i_main : <<assign>> i=2
+main <-- i_main : 2
+end
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+group if [a > b]
+end
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+group if [a >= b]
+end
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+group if [a == b]
+end
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+group if [a != b]
+main -> i_main : <<assign>> i=6
+main <-- i_main : 6
+end
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+group if [a && b]
+main -> i_main : <<assign>> i=7
+main <-- i_main : 7
+end
+main -[hidden]> i_main : ""
+group if [a || b]
+main -> i_main : <<assign>> i=8
+main <-- i_main : 8
+end
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+group if [(a + 5) == b]
+main -> i_main : <<assign>> i=9
+main <-- i_main : 9
+end
+main -[hidden]> i_main : ""
+group if [a == 1]
+main -[hidden]> i_main : ""
+else else-if: a == 2
+main -[hidden]> i_main : ""
+else else-if: a == 5
+main -> i_main : <<assign>> i=12
+main <-- i_main : 12
+end
+main -[hidden]> i_main : ""
+main -> i_main : <<assign>> i=5
+main <-- i_main : 5
+group for [i < b]
+main -> i_main : get
+main <-- i_main : 5
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+main -> i_main : get
+main <-- i_main : 5
+main -> i_main : <<compute>> i=7
+main <-- i_main : 7
+main -> i_main : get
+main <-- i_main : 7
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+main -> i_main : get
+main <-- i_main : 7
+main -> i_main : <<compute>> i=9
+main <-- i_main : 9
+main -> i_main : get
+main <-- i_main : 9
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+main -> i_main : get
+main <-- i_main : 9
+main -> i_main : <<compute>> i=11
+main <-- i_main : 11
+main -> i_main : get
+main <-- i_main : 11
+main -[hidden]> i_main : ""
+end
+deactivate i_main
+destroy i_main
+@enduml

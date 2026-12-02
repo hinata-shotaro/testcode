@@ -1,0 +1,15 @@
+@startuml
+!pragma teoz true
+scale 1.2
+skinparam responseMessageBelowArrow true
+actor "main" as main
+participant "c" as c_main
+activate main
+main -> c_main ** : <<bind>> c
+main <-- c_main : @c
+main -> c_main : <<assign>> c="A"
+activate c_main
+main <-- c_main : "A"
+deactivate c_main
+destroy c_main
+@enduml

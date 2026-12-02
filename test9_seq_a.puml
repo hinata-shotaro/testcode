@@ -1,0 +1,131 @@
+@startuml
+!pragma teoz true
+scale 1.2
+skinparam responseMessageBelowArrow true
+actor "main" as main
+participant "a" as a_main
+activate main
+main -> a_main ** : <<bind>> a
+main <-- a_main : @a
+main -> a_main : <<assign>> a=10
+activate a_main
+main <-- a_main : 10
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -> a_main : get
+main <-- a_main : 10
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -> a_main : get
+main <-- a_main : 10
+main -> a_main : <<compute>> a=11
+main <-- a_main : 11
+main -> a_main : get
+main <-- a_main : 11
+main -> a_main : <<compute>> a=10
+main <-- a_main : 10
+main -> a_main : get
+main <-- a_main : 10
+main -> a_main : <<compute>> a=11
+main <-- a_main : 11
+main -> a_main : get
+main <-- a_main : 11
+main -> a_main : <<compute>> a=10
+main <-- a_main : 10
+main -> a_main : get
+main <-- a_main : 10
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -> a_main : get
+main <-- a_main : 10
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -> a_main : get
+main <-- a_main : 10
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -> a_main : get
+main <-- a_main : 10
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -> a_main : get
+main <-- a_main : 10
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -> a_main : get
+main <-- a_main : 10
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -> a_main : get
+main <-- a_main : 10
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -> a_main : get
+main <-- a_main : 10
+main -[hidden]> a_main : ""
+main -> a_main : <<compute>> a=30
+main <-- a_main : 30
+main -> a_main : get
+main <-- a_main : 30
+main -[hidden]> a_main : ""
+main -> a_main : <<compute>> a=33
+main <-- a_main : 33
+main -> a_main : get
+main <-- a_main : 33
+main -[hidden]> a_main : ""
+main -> a_main : <<compute>> a=30
+main <-- a_main : 30
+main -> a_main : get
+main <-- a_main : 30
+main -[hidden]> a_main : ""
+main -> a_main : <<compute>> a=10
+main <-- a_main : 10
+main -> a_main : get
+main <-- a_main : 10
+main -[hidden]> a_main : ""
+main -> a_main : <<compute>> a=1
+main <-- a_main : 1
+main -> a_main : <<assign>> a=8
+main <-- a_main : 8
+main -> a_main : get
+main <-- a_main : 8
+main -[hidden]> a_main : ""
+main -> a_main : <<compute>> a=64
+main <-- a_main : 64
+main -> a_main : get
+main <-- a_main : 64
+main -[hidden]> a_main : ""
+main -> a_main : <<compute>> a=8
+main <-- a_main : 8
+main -> a_main : get
+main <-- a_main : 8
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -> a_main : get
+main <-- a_main : 8
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -> a_main : get
+main <-- a_main : 8
+main -[hidden]> a_main : ""
+main -[hidden]> a_main : ""
+main -> a_main : get
+main <-- a_main : 8
+main -[hidden]> a_main : ""
+main -> a_main : <<compute>> a=0
+main <-- a_main : 0
+main -> a_main : get
+main <-- a_main : 0
+main -[hidden]> a_main : ""
+main -> a_main : <<compute>> a=3
+main <-- a_main : 3
+main -> a_main : get
+main <-- a_main : 3
+main -[hidden]> a_main : ""
+main -> a_main : <<compute>> a=3
+main <-- a_main : 3
+deactivate a_main
+destroy a_main
+@enduml

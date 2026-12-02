@@ -1,0 +1,71 @@
+@startuml
+!pragma teoz true
+scale 1.2
+skinparam responseMessageBelowArrow true
+actor "main" as main
+participant "sum" as sum_main
+activate main
+main -[hidden]> sum_main : ""
+main -> sum_main ** : <<bind>> sum
+main <-- sum_main : @sum
+main -> sum_main : <<assign>> sum=0
+activate sum_main
+main <-- sum_main : 0
+main -[hidden]> sum_main : ""
+group for [i < 5]
+main -[hidden]> sum_main : ""
+main -[hidden]> sum_main : ""
+group if [i == 1]
+end
+main -[hidden]> sum_main : ""
+group if [i == 3]
+end
+main -> sum_main : get
+main <-- sum_main : 0
+main -[hidden]> sum_main : ""
+main -> sum_main : <<compute>> sum=0
+main <-- sum_main : 0
+main -[hidden]> sum_main : ""
+main -[hidden]> sum_main : ""
+main -[hidden]> sum_main : ""
+main -[hidden]> sum_main : ""
+group if [i == 1]
+end
+main -[hidden]> sum_main : ""
+main -[hidden]> sum_main : ""
+main -[hidden]> sum_main : ""
+main -[hidden]> sum_main : ""
+group if [i == 1]
+end
+main -[hidden]> sum_main : ""
+group if [i == 3]
+end
+main -> sum_main : get
+main <-- sum_main : 0
+main -[hidden]> sum_main : ""
+main -> sum_main : <<compute>> sum=2
+main <-- sum_main : 2
+main -[hidden]> sum_main : ""
+main -[hidden]> sum_main : ""
+main -[hidden]> sum_main : ""
+main -[hidden]> sum_main : ""
+group if [i == 1]
+end
+main -[hidden]> sum_main : ""
+group if [i == 3]
+end
+end
+main -[hidden]> sum_main : ""
+main -[hidden]> sum_main : ""
+group while [w < 2]
+main -[hidden]> sum_main : ""
+main -[hidden]> sum_main : ""
+main -[hidden]> sum_main : ""
+main -[hidden]> sum_main : ""
+main -[hidden]> sum_main : ""
+main -[hidden]> sum_main : ""
+main -[hidden]> sum_main : ""
+end
+deactivate sum_main
+destroy sum_main
+@enduml

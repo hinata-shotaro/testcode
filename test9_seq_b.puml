@@ -1,0 +1,112 @@
+@startuml
+!pragma teoz true
+scale 1.2
+skinparam responseMessageBelowArrow true
+actor "main" as main
+participant "b" as b_main
+activate main
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main ** : <<bind>> b
+main <-- b_main : @b
+main -> b_main : <<assign>> b=3
+activate b_main
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+main -[hidden]> b_main : ""
+main -> b_main : get
+main <-- b_main : 3
+main -[hidden]> b_main : ""
+deactivate b_main
+destroy b_main
+@enduml

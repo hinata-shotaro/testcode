@@ -1,0 +1,46 @@
+@startuml
+!pragma teoz true
+scale 1.2
+skinparam responseMessageBelowArrow true
+actor "main" as main
+participant "x" as x_main
+activate main
+main -> x_main ** : <<bind>> x
+main <-- x_main : @x
+activate x_main
+main -> x_main : <<assign>> x=3
+main <-- x_main : 3
+main -[hidden]> x_main : ""
+main -[hidden]> x_main : ""
+main -> x_main : get
+main <-- x_main : 3
+group if [x > 10]
+else else
+main -> x_main : get
+main <-- x_main : 3
+main -[hidden]> main : ""
+main -[hidden]> x_main : ""
+main -[hidden]> x_main : ""
+main -[hidden]> x_main : ""
+main -[hidden]> x_main : ""
+main -[hidden]> x_main : ""
+main -[hidden]> x_main : ""
+main -[hidden]> main : ""
+main -[hidden]> x_main : ""
+end
+main -> x_main : get
+main <-- x_main : 3
+group if [x == 1]
+main -> x_main : get
+main <-- x_main : 3
+else else-if: x == 2
+end
+main -[hidden]> x_main : ""
+main -[hidden]> main : ""
+main -[hidden]> x_main : ""
+main -[hidden]> x_main : ""
+main -[hidden]> x_main : ""
+main -[hidden]> main : ""
+deactivate x_main
+destroy x_main
+@enduml

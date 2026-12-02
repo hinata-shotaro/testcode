@@ -1,0 +1,29 @@
+@startuml
+!pragma teoz true
+scale 1.2
+skinparam responseMessageBelowArrow true
+actor "main" as main
+participant "count" as count_main
+activate main
+main -> count_main ** : <<bind>> count
+main <-- count_main : @count
+activate count_main
+main -> count_main : <<assign>> count=0
+main <-- count_main : 0
+group do-while [count < 2]
+main -> count_main : get
+main <-- count_main : 0
+main -> count_main : <<compute>> count=1
+main <-- count_main : 1
+main -> count_main : get
+main <-- count_main : 1
+main -> count_main : get
+main <-- count_main : 1
+main -> count_main : <<compute>> count=2
+main <-- count_main : 2
+main -> count_main : get
+main <-- count_main : 2
+end
+deactivate count_main
+destroy count_main
+@enduml

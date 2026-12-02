@@ -1,0 +1,86 @@
+@startuml
+!pragma teoz true
+scale 1.2
+skinparam responseMessageBelowArrow true
+actor "main" as main
+participant "i" as i_main
+activate main
+main -> i_main ** : <<bind>> i
+main <-- i_main : @i
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+main -> i_main : <<assign>> i=0
+activate i_main
+main <-- i_main : 0
+group for [i < 5]
+main -> i_main : get
+main <-- i_main : 0
+main -> i_main : get
+main <-- i_main : 0
+group if [i == 1]
+end
+main -> i_main : get
+main <-- i_main : 0
+group if [i == 3]
+end
+main -[hidden]> i_main : ""
+main -> i_main : get
+main <-- i_main : 0
+main -[hidden]> i_main : ""
+main -> i_main : get
+main <-- i_main : 0
+main -> i_main : <<compute>> i=1
+main <-- i_main : 1
+main -> i_main : get
+main <-- i_main : 1
+main -> i_main : get
+main <-- i_main : 1
+group if [i == 1]
+end
+main -> i_main : get
+main <-- i_main : 1
+main -> i_main : <<compute>> i=2
+main <-- i_main : 2
+main -> i_main : get
+main <-- i_main : 2
+main -> i_main : get
+main <-- i_main : 2
+group if [i == 1]
+end
+main -> i_main : get
+main <-- i_main : 2
+group if [i == 3]
+end
+main -[hidden]> i_main : ""
+main -> i_main : get
+main <-- i_main : 2
+main -[hidden]> i_main : ""
+main -> i_main : get
+main <-- i_main : 2
+main -> i_main : <<compute>> i=3
+main <-- i_main : 3
+main -> i_main : get
+main <-- i_main : 3
+main -> i_main : get
+main <-- i_main : 3
+group if [i == 1]
+end
+main -> i_main : get
+main <-- i_main : 3
+group if [i == 3]
+end
+end
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+group while [w < 2]
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+main -[hidden]> i_main : ""
+end
+deactivate i_main
+destroy i_main
+@enduml

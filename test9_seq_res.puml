@@ -1,0 +1,102 @@
+@startuml
+!pragma teoz true
+scale 1.2
+skinparam responseMessageBelowArrow true
+actor "main" as main
+participant "res" as res_main
+activate main
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -> res_main ** : <<bind>> res
+main <-- res_main : @res
+main -> res_main : <<assign>> res=0
+activate res_main
+main <-- res_main : 0
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -> res_main : <<compute>> res=15
+main <-- res_main : 15
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -> res_main : <<compute>> res=30
+main <-- res_main : 30
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -> res_main : <<compute>> res=13
+main <-- res_main : 13
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -> res_main : <<compute>> res=7
+main <-- res_main : 7
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -> res_main : <<compute>> res=3
+main <-- res_main : 3
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -> res_main : <<compute>> res=1
+main <-- res_main : 1
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -> res_main : <<compute>> res=80
+main <-- res_main : 80
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -> res_main : <<compute>> res=1
+main <-- res_main : 1
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -> res_main : <<compute>> res=0
+main <-- res_main : 0
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -> res_main : <<compute>> res=11
+main <-- res_main : 11
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -> res_main : <<compute>> res=11
+main <-- res_main : 11
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+main -[hidden]> res_main : ""
+deactivate res_main
+destroy res_main
+@enduml

@@ -1,0 +1,44 @@
+@startuml
+!pragma teoz true
+scale 1.2
+skinparam responseMessageBelowArrow true
+actor "main" as main
+actor "calc" as calc_1
+participant "p" as p_calc_1
+activate main
+main -[hidden]> p_calc_1 : ""
+main -[hidden]> p_calc_1 : ""
+main -[hidden]> p_calc_1 : ""
+main -[hidden]> p_calc_1 : ""
+main -[hidden]> p_calc_1 : ""
+group if [x > 10]
+else else
+main -[hidden]> p_calc_1 : ""
+main -> calc_1 ++ : calc()
+calc_1 -> p_calc_1 ** : <<bind>> p
+calc_1 <-- p_calc_1 : @p
+activate p_calc_1
+calc_1 -> p_calc_1 : <<assign>> p=3
+calc_1 <-- p_calc_1 : 3
+calc_1 -> p_calc_1 : get
+calc_1 <-- p_calc_1 : 3
+calc_1 -[hidden]> p_calc_1 : ""
+calc_1 -[hidden]> p_calc_1 : ""
+calc_1 -[hidden]> p_calc_1 : ""
+deactivate p_calc_1
+destroy p_calc_1
+main <-- calc_1 -- : 6
+main -[hidden]> p_calc_1 : ""
+end
+main -[hidden]> p_calc_1 : ""
+group if [x == 1]
+main -[hidden]> p_calc_1 : ""
+else else-if: x == 2
+end
+main -[hidden]> p_calc_1 : ""
+main -[hidden]> main : ""
+main -[hidden]> p_calc_1 : ""
+main -[hidden]> p_calc_1 : ""
+main -[hidden]> p_calc_1 : ""
+main -[hidden]> main : ""
+@enduml

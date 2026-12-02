@@ -1,0 +1,44 @@
+@startuml
+!pragma teoz true
+scale 1.2
+skinparam responseMessageBelowArrow true
+actor "main" as main
+actor "calc" as calc_1
+participant "local_v" as local_v_calc_1
+activate main
+main -[hidden]> local_v_calc_1 : ""
+main -[hidden]> local_v_calc_1 : ""
+main -[hidden]> local_v_calc_1 : ""
+main -[hidden]> local_v_calc_1 : ""
+main -[hidden]> local_v_calc_1 : ""
+group if [x > 10]
+else else
+main -[hidden]> local_v_calc_1 : ""
+main -> calc_1 ++ : calc()
+calc_1 -[hidden]> local_v_calc_1 : ""
+calc_1 -[hidden]> local_v_calc_1 : ""
+calc_1 -[hidden]> local_v_calc_1 : ""
+calc_1 -> local_v_calc_1 ** : <<bind>> local_v
+calc_1 <-- local_v_calc_1 : @local_v
+activate local_v_calc_1
+calc_1 -> local_v_calc_1 : <<compute>> local_v=6
+calc_1 <-- local_v_calc_1 : 6
+calc_1 -> local_v_calc_1 : get
+calc_1 <-- local_v_calc_1 : 6
+deactivate local_v_calc_1
+destroy local_v_calc_1
+main <-- calc_1 -- : 6
+main -[hidden]> local_v_calc_1 : ""
+end
+main -[hidden]> local_v_calc_1 : ""
+group if [x == 1]
+main -[hidden]> local_v_calc_1 : ""
+else else-if: x == 2
+end
+main -[hidden]> local_v_calc_1 : ""
+main -[hidden]> main : ""
+main -[hidden]> local_v_calc_1 : ""
+main -[hidden]> local_v_calc_1 : ""
+main -[hidden]> local_v_calc_1 : ""
+main -[hidden]> main : ""
+@enduml
